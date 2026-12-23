@@ -109,9 +109,7 @@ Sempre nesta ordem (`testes_montar.legendar`), sobre o quadro cru de cada grupo:
 
 ## 6. Som
 
-- **M20. Voz gravada pelo autor, ou só legenda; TTS só se ele quiser.** · *Por quê:* a voz conduz o sentimento; trocá-la
-  por TTS sem combinar muda o filme. · *Corrigir:* sem a voz gravada, a narração vai em legenda e o som é de efeitos e
-  ambiente.
+- **M20. Confirme a narração antes de produzir.** Depois de aprovar o roteiro e definir a direção cinematográfica, peça a gravação ou a confirmação de que será sem voz. Se o usuário prometeu o áudio, aguarde. Meça a duração e as pausas da gravação antes de marcar os cortes, as legendas e os efeitos. Preserve as palavras e a velocidade da fala. Se o vídeo for sem voz, use o ritmo aprovado.
 - **M21. Um efeito por evento, só onde a imagem mostra a ação.** · *Por quê:* som sem ação na tela confunde; ação sem som
   some. · *Medir:* ~8 efeitos a cada 10 s, todos abaixo da voz, cada um no quadro do impacto (a batida encosta no quadro
   do som, ≤ 3 mm). · *Corrigir:* efeitos sintetizados em código (`som.py`: `Mixagem(dur).por(t, som, ganho_db)`, `baque`,
@@ -202,7 +200,7 @@ ffmpeg -hide_banner -i final.mp4 -af loudnorm=print_format=json -f null - 2>&1 |
 - [ ] Passagens de lugar ou tempo por chicote (4 + 4 quadros, borrão contínuo, sopro); nenhum clarão nem fade.
 - [ ] Nada some, troca de pose ou pula no corte; cortes casados medidos no primeiro quadro.
 - [ ] Um som por ação visível, no quadro do impacto; passo só com a raiz andando; tom de sala sem grave.
-- [ ] Sem TTS, a menos que o autor peça; narração gravada ou só legenda.
+- [ ] Narração recebida e sincronizada ou vídeo sem voz confirmado pelo usuário. Nenhuma voz gerada automaticamente.
 - [ ] Loudness medido na saída: -14 LUFS com voz; sem voz, ganho fixo plano; pico ≤ -1,5 dBTP.
 - [ ] Abre com imagem em movimento; cartela final sobre preto, com o acorde.
 - [ ] Prévia a 50% conferida antes do render a 100%; contorno de 6-8 px no quadro final.

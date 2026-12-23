@@ -1,5 +1,7 @@
 # O fluxo, comando por comando
 
+Para um tema novo, siga [Do tema ao vídeo](../SKILL.md#do-tema-ao-vídeo). Apresente o roteiro e aguarde aprovação. Depois, pergunte sobre a direção cinematográfica e aguarde a escolha. Em seguida, peça a gravação ou a decisão de seguir sem voz. Aguarde o áudio prometido antes de produzir qualquer cena.
+
 Todos os comandos rodam de dentro da pasta do projeto criada pelo `novo_projeto.py`. `blender` é o executável do Blender
 (no macOS: `/Applications/Blender.app/Contents/MacOS/Blender`; defina `BLENDER` se não estiver no PATH).
 

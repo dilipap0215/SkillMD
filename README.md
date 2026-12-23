@@ -8,7 +8,15 @@ O exemplo do **Caramelo** gera um cavalo articulado, quatro atores, casas, telha
 
 [Baixe a versão 1.2.0](https://github.com/99phx/estilo-zelva/releases/tag/v1.2.0). O ZIP da skill inclui o gerador da biblioteca. A extensão independente Farol traz sua [própria licença GPL-3.0-or-later](plugin/skills/animacao-cel-3d/exemplos/resgate/farol/COPYING).
 
-## Instalar no Codex
+## Criar um vídeo a partir de um tema
+
+Siga o fluxo [Do tema ao vídeo](plugin/skills/animacao-cel-3d/SKILL.md#do-tema-ao-vídeo) nesta versão do repositório. Você recebe o roteiro para aprovar, escolhe a direção cinematográfica e envia a narração ou escolhe seguir sem voz. A produção começa depois dessas três etapas.
+
+> Use @animacao-cel-3d para um vídeo de 30 segundos sobre por que sonhamos. Comece pelo roteiro e aguarde minha aprovação.
+
+## Instalação da versão original no Codex
+
+As instruções de instalação abaixo são do projeto original. Para o fluxo deste repositório, use a pasta [animacao-cel-3d](plugin/skills/animacao-cel-3d/) da branch `main`.
 
 ```sh
 codex plugin marketplace add 99phx/estilo-zelva
@@ -17,15 +25,15 @@ codex plugin add animacao-cel-3d@estilo-zelva
 
 Exemplo de pedido para uma nova conversa
 
-> Use $animacao-cel-3d para planejar uma história real. Mostre o problema no primeiro segundo, monte o elenco e compare três enquadramentos com a minha referência antes de renderizar o piloto.
+> Use $animacao-cel-3d para planejar uma história real. Apresente primeiro o roteiro. Depois da aprovação, proponha três enquadramentos e aguarde minha escolha antes de pedir a narração.
 
 ## Gerar a cena sem serviços externos
 
 Com Python 3.9+ e Blender 5.2 instalados, rode em uma pasta de trabalho. Se preciso, defina BLENDER com o caminho do executável. Escolha um destino novo.
 
 ```sh
-git clone https://github.com/99phx/estilo-zelva.git
-cd estilo-zelva
+git clone https://github.com/dilipap0215/SkillMD.git
+cd SkillMD
 python3 plugin/skills/animacao-cel-3d/scripts/laboratorio.py caramelo ../meu-caramelo
 ```
 

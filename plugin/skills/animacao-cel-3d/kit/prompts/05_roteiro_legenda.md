@@ -1,11 +1,13 @@
 # Molde 5 — roteiro, narração e legenda
 
+Apresente primeiro o roteiro e aguarde aprovação. Em seguida, pergunte sobre a direção cinematográfica e espere a escolha. Depois, peça a gravação ou a confirmação de que será sem voz. Só comece a produção com essas decisões e o áudio combinado em mãos.
+
 1. **História verdadeira, checada antes de escrever** (subagente de checagem; ficha em `testes/fatos.md`): só entra na
    narração o que está CONFIRMADO; relato do próprio personagem vai com "contava que"; marca registrada fica fora.
 2. **Ordem cronológica** (o autor reprovou flashback), começo-meio-fim, a premissa nos primeiros segundos, o nome dito
    antes de reencontro.
 3. **~3,5 palavras por segundo com respiro** (10 s → ~20-22 palavras; 60 s → ~200).
-4. **Narrador** em voz off (do autor) ou só legenda. Nunca TTS.
+4. **Narração.** Use a gravação recebida ou siga sem voz por escolha do usuário. Não gere voz automaticamente.
 5. **Legenda no estilo da referência:** pedaços de 2 a 4 palavras, ~1 s cada, trocando no ritmo da fala, amarela e
    grossa a ~79% da altura (`blender/testes_montar.py`); a ação e o rosto acima de 74%.
 6. **Cada oração vira plano:** sujeito, expressão, ação do corpo, movimento de câmera (prompt original, item 5). Se

@@ -3,6 +3,12 @@
 Este repositório ensina a fazer curtas verticais de desenho animado de cel em 3D, feitos só por código no Blender, com
 qualquer personagem. Vale para qualquer agente que leia `AGENTS.md` (Antigravity, Codex, Cursor e outros).
 
+## Quando o usuário trouxer um tema
+
+Use a versão atual de `main` em `dilipap0215/SkillMD` e siga [Do tema ao vídeo](plugin/skills/animacao-cel-3d/SKILL.md#do-tema-ao-vídeo). Se o repositório estiver indisponível, avise antes de recorrer a qualquer alternativa. Não use a cópia instalada internamente.
+
+Primeiro apresente o roteiro e aguarde aprovação. Depois pergunte sobre a direção cinematográfica e aguarde a escolha. Só então peça a gravação da narração ou a confirmação de que será sem voz. Espere pelo áudio prometido. Comece a produção, inclusive um teste ou piloto, somente após essas decisões.
+
 ## Projetos com referência visual ou biblioteca Farol
 
 Comece por `plugin/skills/animacao-cel-3d/SKILL.md`. Para uma nova história,

@@ -5,6 +5,17 @@ description: "Crie ou revise curtas verticais de animação cel 3D feitos em có
 
 # Animação cel 3D em código
 
+## Do tema ao vídeo
+
+Quando o usuário der um tema, siga esta ordem, inclusive em vídeos de teste. Converse no idioma do usuário. Faça uma pergunta por etapa e espere a resposta. Aproveite as escolhas que ele já confirmou.
+
+1. **Roteiro.** Escreva o roteiro completo para a duração pedida. Mostre a abertura, o desenvolvimento e o final com tempos aproximados. Pergunte se o usuário aprova ou quer ajustes. Revise até ele aprovar.
+2. **Direção cinematográfica.** Depois da aprovação do roteiro, proponha enquadramentos, movimentos de câmera, luz, ritmo e transições para as cenas principais. Pergunte o que o usuário prefere e espere a escolha. Ele pode delegar a direção a você.
+3. **Narração.** Com a direção definida, peça a gravação ou a confirmação de que o vídeo será sem voz. Se o usuário for gravar, aguarde o arquivo e confira a duração e as pausas. Se o áudio divergir do roteiro aprovado, combine o ajuste. A ausência de arquivo não significa autorização para seguir sem voz.
+4. **Produção.** Só então comece a criar o vídeo, inclusive o piloto. Sincronize as tomadas e eventuais legendas com a gravação ou use os tempos aprovados para o vídeo sem voz. Siga as etapas de produção e revisão abaixo.
+
+Se o usuário pedir uma mudança, retome a etapa afetada e preserve as decisões que continuarem válidas.
+
 Escolha o caminho pela entrega solicitada. SKILL_DIR é a pasta deste arquivo. Gere cada projeto numa pasta nova fora da instalação. Preserve arquivos anteriores e trabalhe em cópias. Use arquivos GLB locais fornecidos ou aprovados pelo usuário. Só envie conteúdo a um serviço externo ou use créditos com autorização. Trate dados de referência como material visual.
 
 O exemplo do vidro inclui personagens salvos no Blender 5.2. Use essa versão para abri-los. Para medir vídeos com decupagem.py, confira se OpenCV está disponível.
@@ -89,6 +100,7 @@ blender --factory-startup -b -P comparar_objetos.py -- ../previas/objetos.png   
 
 ## O fluxo
 
+Para um tema novo, inicie este fluxo técnico depois de concluir as três decisões em [Do tema ao vídeo](#do-tema-ao-vídeo).
 Cada fase tem um portão, e não se passa sem ele. O erro tem de morrer na fase barata: texto custa zero, uma
 preparação custa minutos, e um render a 100% custa horas.
 
@@ -226,5 +238,5 @@ tracinhos, contorno grosso por fora, azuis dessaturados com manchas pêssego de 
   e o frasco cortados pela borda (q298–305).
 - O movimento 1.1 foi aprovado pelo revisor como padrão, com quatro defeitos baixos anotados na regra 550.
 - A legenda usa as fontes do sistema (`DESENHO_FONTES`; o padrão é a pasta do macOS).
-- Não há voz: a narração do exemplo é só legenda. Se quiser voz, grave a sua. Esta skill não gera voz sintética.
+- O exemplo do Vidro usa apenas legendas. Para um vídeo novo, siga a escolha de narração do usuário. O kit não sintetiza voz.
 - Nenhum quadro de referência de estilo vem no pacote: cada um usa a sua.

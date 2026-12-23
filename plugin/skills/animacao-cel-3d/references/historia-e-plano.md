@@ -1,5 +1,7 @@
 # Regras de história e plano
 
+Para um tema novo, siga [Do tema ao vídeo](../SKILL.md#do-tema-ao-vídeo). Apresente o roteiro e aguarde aprovação. Depois, pergunte sobre a direção cinematográfica e aguarde a escolha. Em seguida, peça a gravação ou a decisão de seguir sem voz. Aguarde o áudio prometido antes de produzir qualquer cena.
+
 Para que serve: o que um projeto real aprendeu (em várias versões reprovadas pelo autor) sobre a história e o plano de
 tomadas de um curta vertical. Leia antes de escrever o roteiro e de novo quando a leitura cega disser "não entendi".
 
@@ -12,11 +14,11 @@ tomadas de um curta vertical. Leia antes de escrever o roteiro e de novo quando 
 - **Começo, meio e fim com virada.** · *Corrigir:* se o fim não paga a premissa, a história está incompleta, não o plano.
 
 ## Narrador e emoção
-- **Uma voz off conduz e diz o que os personagens não dizem.** · *Por quê:* sem narrador o autor achou o roteiro frio
+- **Quando escolhida, a voz em off conduz e diz o que os personagens não dizem.** · *Por quê:* sem narrador o autor achou o roteiro frio
   ("não tá sensitivo").
 - **Respiro nas emoções** (0,5-1 s sem fala) e **transições casadas** (o mesmo som, gesto ou cor entre duas cenas).
   · *Por quê:* corte seco sem motivo lê como erro.
-- **A narração é do autor ou só legenda** quando ele não quer voz sintética: nunca gerar voz sem o sim dele.
+- **Sem voz por escolha do usuário**, conte a história pelas ações e use as legendas combinadas. Não substitua uma gravação pendente.
 
 ## Nomes e personagens
 - **Nome de loja ou empresa normal**, do jeito que se batiza de verdade ("Casa Moreira", "Silva Calçados"). · *Por quê:* nome que vira piada

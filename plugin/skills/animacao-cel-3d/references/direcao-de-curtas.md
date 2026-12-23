@@ -1,5 +1,7 @@
 # Da referência ao piloto
 
+Para um tema novo, proponha a direção depois da aprovação do roteiro. Espere a escolha de câmera, luz e transições antes de pedir a narração. Só produza o piloto após receber o áudio ou a confirmação de que será sem voz. Veja [Do tema ao vídeo](../SKILL.md#do-tema-ao-vídeo).
+
 Use estas decisões para histórias autorais com uma referência visual, sobretudo quando uma versão perdeu a semelhança. As métricas são pistas para revisão. O veredito do diretor fica separado.
 
 ## Antes de modelar

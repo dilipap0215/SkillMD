@@ -44,6 +44,16 @@ PROJETO_MD = """# {nome}
 
 Roteiro de etapas (marque ao passar no portão). O método está na skill `animacao-cel-3d` (SKILL.md e references/).
 
+## Antes da produção
+
+- [ ] Roteiro apresentado e aprovado pelo usuário.
+- [ ] Direção cinematográfica escolhida ou delegada após a aprovação do roteiro.
+- [ ] Narração solicitada após a escolha de direção. Gravação recebida e duração conferida ou vídeo sem voz confirmado.
+
+Aguarde cada resposta antes da próxima etapa. Comece o piloto somente após concluir as três etapas.
+
+## Produção e revisão
+
 - [ ] 1. História, batidas e plano de tomadas (references/historia-e-plano.md) — cada frase tem um plano; fatos checados
 - [ ] 2. Personagens: folha, pose A, 3D, rig, mãos, textura chapada (references/personagem.md) — registrados em blender/elenco.json
 - [ ] 3. Rosto 2D de cada personagem (references/rosto.md) — camadas conferidas a 4x e no tamanho da tela

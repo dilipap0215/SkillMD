@@ -1,8 +1,11 @@
 interface:
   display_name: Animação cel 3D
   short_description: Planeje, anime e confira curtas 3D em código
-  default_prompt: Use $animacao-cel-3d para planejar o elenco e testar a abertura
-    de um curta com base na referência original.
+  default_prompt: >-
+    Use $animacao-cel-3d para escrever o roteiro e aguardar minha aprovação.
+    Depois, pergunte sobre a direção cinematográfica e espere minha escolha.
+    Em seguida, peça a narração ou aguarde minha confirmação de que será sem voz.
+    Só então produza o vídeo.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

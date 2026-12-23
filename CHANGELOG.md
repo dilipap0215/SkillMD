@@ -1,5 +1,9 @@
 # Mudanças
 
+## Alterações neste repositório
+
+- Novos vídeos passam pela aprovação do roteiro, pela escolha da direção cinematográfica e pela confirmação da narração antes da produção. O checklist gerado em `PROJETO.md` registra cada decisão.
+
 ## 1.2.0 (14/12/2026)
 
 - Plugin do Codex com a mesma skill do Claude Code. Mantidos os adaptadores e o exemplo do Vidro.
