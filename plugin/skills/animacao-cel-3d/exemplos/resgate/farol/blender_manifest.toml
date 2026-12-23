@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "farol_elenco"
+version = "1.2.0"
+name = "Farol • Elenco"
+tagline = "Insira atores, anime poses e confira proporções e cores"
+maintainer = "Farol"
+type = "add-on"
+tags = ["Animation", "Rigging"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+files = "Ler catálogo, poses e arquivos Blender do elenco escolhido"

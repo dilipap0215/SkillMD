@@ -1,0 +1,14 @@
+interface:
+  display_name: Animação cel 3D
+  short_description: Planeje, anime e confira curtas 3D em código
+  default_prompt: Use $animacao-cel-3d para planejar o elenco e testar a abertura
+    de um curta com base na referência original.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+units("m")
+cabo = cone(0.0095, 0.0115, 0.305, segs=24) | align_z0(0) | scale(1, 0.72, 1) | bevel(bottom_rim, 0.003) | mat("madeira", color=(0.62,0.42,0.24))
+cabeca = box(0.115, 0.028, 0.030) | move(0.012, 0, 0.300) | bevel(all, 0.004) | mat("ferro", color=(0.30,0.32,0.36), metallic=0.8, roughness=0.4)
+face = cyl(0.016, 0.012, axis=x) | move(0.075, 0, 0.300) | bevel(all, 0.0014) | mat("ferro", color=(0.30,0.32,0.36), metallic=0.8, roughness=0.4)
